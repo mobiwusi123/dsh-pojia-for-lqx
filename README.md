@@ -104,5 +104,5 @@ node installer\verify.mjs --profile desktop
 
 ## 说明与署名
 
-- 「破甲」能力来自 [`dsh-purge`](https://github.com/YuJunZhiXue/dsh-purge)（上游现为 `HunYiSage/dsh-purge` 维护，MIT/Apache-2.0），本向导只做安装与自动应用编排，未复制其提示词内容。
+- 「破甲」能力来自 `dsh-purge`（Apache-2.0，原作者署名与二开要求见其 README 署名章节）。上游 `YuJunZhiXue/dsh-purge` 与 `HunYiSage/dsh-purge` 均已下线（404），当前可用的全量镜像：[`mmparko/dsh-purge`](https://github.com/mmparko/dsh-purge)（保留完整分支与 tag）与 [`kingcharleslzy-ai/dsh-purge`](https://github.com/kingcharleslzy-ai/dsh-purge)（社区维护版）。本向导只做安装与自动应用编排，未复制其提示词内容。
 - 本向导自身为 MIT。
