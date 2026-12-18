@@ -104,5 +104,7 @@ node installer\verify.mjs --profile desktop
 
 ## 说明与署名
 
-- 「破甲」能力来自 `dsh-purge`（Apache-2.0，原作者署名与二开要求见其 README 署名章节）。上游 `YuJunZhiXue/dsh-purge` 与 `HunYiSage/dsh-purge` 均已下线（404），当前可用的全量镜像：[`mmparko/dsh-purge`](https://github.com/mmparko/dsh-purge)（保留完整分支与 tag）与 [`kingcharleslzy-ai/dsh-purge`](https://github.com/kingcharleslzy-ai/dsh-purge)（社区维护版）。本向导只做安装与自动应用编排，未复制其提示词内容。
+- 「破甲」能力来自 `dsh-purge` v1.1.92，署名按包内 `NOTICE` 原文保留：Copyright 2026 HunYiSage，Source: <https://github.com/HunYiSage/dsh-purge>，由 dsh-purge maintainers team 维护，Apache License 2.0，二开须保留 NOTICE 与署名；`skills/redteam/` 来源于上游 `YuJunZhiXue/dsh-purge`，经镜像 `mmparko/dsh-purge` 获取。
+- 原来源仓库 `YuJunZhiXue/dsh-purge`、官方仓库 `HunYiSage/dsh-purge` 现均已下线（实测 API 404）。当前可用全量镜像：[`mmparko/dsh-purge`](https://github.com/mmparko/dsh-purge)（保留完整分支与 tag）、[`kingcharleslzy-ai/dsh-purge`](https://github.com/kingcharleslzy-ai/dsh-purge)（社区维护版）。
+- 本向导只做安装与自动 apply 编排，未复制其提示词内容，自身为 MIT。
 - 本向导自身为 MIT。
