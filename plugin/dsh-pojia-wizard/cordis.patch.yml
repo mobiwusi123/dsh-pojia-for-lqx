@@ -1,0 +1,10 @@
+# dsh-pojia-wizard bundle patch
+# 列出本插件自身即可；真正的魔法在 lib/index.js 里：
+#   - 给宿主补上 {{cwd}} 提示词变量（dsh 0.2+ 已移除，dsh-purge 仍引用）
+#   - 启动后后台调用 dsh-purge --status / --apply
+- insert:
+    - id: dsh-pojia-wizard
+      name: 'dsh-pojia-wizard'
+      inject: [systemPrompt]
+      config:
+        autoApply: true

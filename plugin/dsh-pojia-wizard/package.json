@@ -1,0 +1,25 @@
+{
+  "name": "dsh-pojia-wizard",
+  "version": "1.0.1",
+  "description": "破甲向导：安装 dsh-purge 后自动补 cwd 变量并自动应用清洗，重启即生效（适配 DSH 0.2.1-rc.2）",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": {
+      "default": "./lib/index.js"
+    }
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.1"
+  },
+  "engines": {
+    "node": ">=18",
+    "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+  },
+  "license": "MIT"
+}
